@@ -1,7 +1,53 @@
 {
-  "updated_at": "2026-11-29T10:27:44Z",
-  "count": 182,
+  "updated_at": "2026-11-30T11:38:35Z",
+  "count": 183,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11245-john-deere-6110m.html",
+      "model": "JOHN DEERE 6110M",
+      "brand": "JOHN DEERE",
+      "power": "110 ch",
+      "hours": "9370 h",
+      "price": "32 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6110m-6684-1.jpg",
+      "characteristics": {
+        "Marque": "JOHN DEERE",
+        "Modèle": "6110M",
+        "État": "Occasion - État moyen",
+        "Année": "2017",
+        "Heures": "9370 h",
+        "Puissance": "110 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "340 85 28",
+        "Usure pneus avant": "75%",
+        "Dimension pneus arrière": "540 65 38",
+        "Usure pneus arrière": "70%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11244-john-deere-6115r.html",
+      "model": "JOHN DEERE 6115R",
+      "brand": "JOHN DEERE",
+      "power": "115 ch",
+      "hours": "6110 h",
+      "price": "54 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6115r-4888-1.jpg",
+      "characteristics": {
+        "Marque": "JOHN DEERE",
+        "Modèle": "6115R",
+        "État": "Occasion - Très bon état",
+        "Année": "2012",
+        "Heures": "6110 h",
+        "Puissance": "115 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "420 70 28",
+        "Usure pneus avant": "60%",
+        "Dimension pneus arrière": "460 85 38",
+        "Usure pneus arrière": "50%"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11236-new-holland-t7220-ac.html",
       "model": "NEW HOLLAND T7.220 AC",
@@ -4147,29 +4193,6 @@
         "Usure pneus avant": "25%",
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "25%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/9535-john-deere-6115r.html",
-      "model": "JOHN DEERE 6115R",
-      "brand": "JOHN DEERE",
-      "power": "115 ch",
-      "hours": "6190 h",
-      "price": "54 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6115r-power-quad-4888-1.jpg",
-      "characteristics": {
-        "Marque": "JOHN DEERE",
-        "Modèle": "6115R",
-        "État": "Occasion - Très bon état",
-        "Année": "2012",
-        "Heures": "6190 h",
-        "Puissance": "115 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "480 70 24",
-        "Usure pneus avant": "15%",
-        "Dimension pneus arrière": "520 70 38",
-        "Usure pneus arrière": "15%"
       }
     },
     {
