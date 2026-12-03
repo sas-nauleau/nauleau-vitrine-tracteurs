@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-01T19:21:42Z",
-  "count": 182,
+  "updated_at": "2026-12-03T00:32:40Z",
+  "count": 183,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11256-john-deere-6195r.html",
+      "model": "JOHN DEERE 6195R",
+      "brand": "JOHN DEERE",
+      "power": "200 ch",
+      "hours": "3942 h",
+      "price": "97 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6195r-6707-1.jpg",
+      "characteristics": {
+        "Marque": "JOHN DEERE",
+        "Modèle": "6195R",
+        "État": "Occasion - Très bon état",
+        "Année": "2020",
+        "Heures": "3942 h",
+        "Puissance": "200 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "VARIATION CONTINUE",
+        "Dimension pneus avant": "600/70R28",
+        "Usure pneus avant": "50%",
+        "Dimension pneus arrière": "650/85R38",
+        "Usure pneus arrière": "50%",
+        "Vitesse maxi": "55 Km/h"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11245-john-deere-6110m.html",
       "model": "JOHN DEERE 6110M",
