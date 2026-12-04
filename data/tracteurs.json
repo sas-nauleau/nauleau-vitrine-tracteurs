@@ -1,7 +1,125 @@
 {
-  "updated_at": "2026-12-03T00:32:40Z",
-  "count": 183,
+  "updated_at": "2026-12-04T03:14:59Z",
+  "count": 181,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11262-claas-arion-620-cis.html",
+      "model": "CLAAS ARION 620 CIS",
+      "brand": "CLAAS",
+      "power": "160 ch",
+      "hours": "3091 h",
+      "price": "62 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-arion-620-cis-6333-1.jpg",
+      "characteristics": {
+        "Marque": "CLAAS",
+        "Modèle": "ARION 620 CIS",
+        "État": "Occasion - Très bon état",
+        "Année": "2017",
+        "Heures": "3091 h",
+        "Puissance": "160 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "FULL POWERSHIFT",
+        "Dimension pneus avant": "480 70 28",
+        "Usure pneus avant": "25%",
+        "Dimension pneus arrière": "580 70 38",
+        "Usure pneus arrière": "25%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11260-valtra-n121-hitech.html",
+      "model": "VALTRA N121 HITECH",
+      "brand": "VALTRA",
+      "power": "130 ch",
+      "hours": "7460 h",
+      "price": "35 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-n121-hitech-6675-1.jpg",
+      "characteristics": {
+        "Marque": "VALTRA",
+        "Modèle": "N121 HITECH",
+        "État": "Occasion - Très bon état",
+        "Année": "2011",
+        "Heures": "7460 h",
+        "Puissance": "130 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "380 85 028",
+        "Usure pneus avant": "30%",
+        "Dimension pneus arrière": "460 85 38",
+        "Usure pneus arrière": "30%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11259-valtra-t155.html",
+      "model": "VALTRA T155",
+      "brand": "VALTRA",
+      "power": "160 ch",
+      "hours": "780 h",
+      "price": "92 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-t155-6711-1.jpg",
+      "characteristics": {
+        "Marque": "VALTRA",
+        "Modèle": "T155",
+        "État": "Occasion - Très bon état",
+        "Année": "2024",
+        "Heures": "780 h",
+        "Puissance": "160 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "480 70 28",
+        "Usure pneus avant": "20%",
+        "Dimension pneus arrière": "580 70 38",
+        "Usure pneus arrière": "20%",
+        "Vitesse maxi": "50 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11258-john-deere-6534-premium.html",
+      "model": "JOHN DEERE 6534 PREMIUM",
+      "brand": "JOHN DEERE",
+      "power": "125 ch",
+      "hours": "4713 h",
+      "price": "55 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6534-premium-6690-1.jpg",
+      "characteristics": {
+        "Marque": "JOHN DEERE",
+        "Modèle": "6534 PREMIUM",
+        "État": "Occasion - Très bon état",
+        "Année": "2011",
+        "Heures": "4713 h",
+        "Puissance": "125 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "16.9.28",
+        "Usure pneus avant": "40%",
+        "Dimension pneus arrière": "20.8.38",
+        "Usure pneus arrière": "30%",
+        "Vitesse maxi": "42 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11257-case-ih-maxxum-110-multicontroller.html",
+      "model": "CASE IH MAXXUM 110 MULTICONTROLEUR",
+      "brand": "CASE IH",
+      "power": "110 ch",
+      "hours": "6900 h",
+      "price": "39 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-case-ih-maxxum-110-multicontroller-6597-1.jpg",
+      "characteristics": {
+        "Marque": "CASE IH",
+        "Modèle": "MAXXUM 110 MULTICONTROLEUR",
+        "État": "Occasion - Très bon état",
+        "Année": "2016",
+        "Heures": "6900 h",
+        "Puissance": "110 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "420 70 28",
+        "Usure pneus avant": "45%",
+        "Dimension pneus arrière": "520 70 38",
+        "Usure pneus arrière": "60%",
+        "Vitesse maxi": "40 Km/h"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11256-john-deere-6195r.html",
       "model": "JOHN DEERE 6195R",
@@ -190,30 +308,6 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11230-case-ih-maxxum-110-multicontroleur.html",
-      "model": "CASE IH MAXXUM 110 MULTICONTROLEUR",
-      "brand": "CASE IH",
-      "power": "110 ch",
-      "hours": "6900 h",
-      "price": "39 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-case-ih-maxxum-110-multicontroller-6597-1.jpg",
-      "characteristics": {
-        "Marque": "CASE IH",
-        "Modèle": "MAXXUM 110 MULTICONTROLEUR",
-        "État": "Occasion - Très bon état",
-        "Année": "2016",
-        "Heures": "6900 h",
-        "Puissance": "110 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "420 70 28",
-        "Usure pneus avant": "45%",
-        "Dimension pneus arrière": "520 70 38",
-        "Usure pneus arrière": "60%",
-        "Vitesse maxi": "40 Km/h"
-      }
-    },
-    {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11229-massey-ferguson-7624-dyna-6.html",
       "model": "MASSEY FERGUSON 7624 DYNA 6",
       "brand": "MASSEY FERGUSON",
@@ -261,30 +355,6 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11226-john-deere-6534-premium.html",
-      "model": "JOHN DEERE 6534 PREMIUM",
-      "brand": "JOHN DEERE",
-      "power": "125 ch",
-      "hours": "4713 h",
-      "price": "55 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6534-premium-6690-1.jpg",
-      "characteristics": {
-        "Marque": "JOHN DEERE",
-        "Modèle": "6534 PREMIUM",
-        "État": "Occasion - Très bon état",
-        "Année": "2011",
-        "Heures": "4713 h",
-        "Puissance": "125 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "16.9.28",
-        "Usure pneus avant": "40%",
-        "Dimension pneus arrière": "20.8.38",
-        "Usure pneus arrière": "30%",
-        "Vitesse maxi": "42 Km/h"
-      }
-    },
-    {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11220-case-ih-cs-120.html",
       "model": "CASE IH CS 120",
       "brand": "CASE IH",
@@ -328,76 +398,6 @@
         "Usure pneus avant": "20%",
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "20%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11218-valtra-t155.html",
-      "model": "VALTRA T155",
-      "brand": "VALTRA",
-      "power": "160 ch",
-      "hours": "780 h",
-      "price": "92 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-t155-6711-1.jpg",
-      "characteristics": {
-        "Marque": "VALTRA",
-        "Modèle": "T155",
-        "État": "Occasion - Très bon état",
-        "Année": "2024",
-        "Heures": "780 h",
-        "Puissance": "160 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "480 70 28",
-        "Usure pneus avant": "20%",
-        "Dimension pneus arrière": "580 70 38",
-        "Usure pneus arrière": "20%",
-        "Vitesse maxi": "50 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11213-valtra-n121-hitech.html",
-      "model": "VALTRA N121 HITECH",
-      "brand": "VALTRA",
-      "power": "130 ch",
-      "hours": "7460 h",
-      "price": "35 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-n121-hitech-6675-1.jpg",
-      "characteristics": {
-        "Marque": "VALTRA",
-        "Modèle": "N121 HITECH",
-        "État": "Occasion - Très bon état",
-        "Année": "2011",
-        "Heures": "7460 h",
-        "Puissance": "130 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "380 85 028",
-        "Usure pneus avant": "30%",
-        "Dimension pneus arrière": "460 85 38",
-        "Usure pneus arrière": "30%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11212-john-deere-6115-rc.html",
-      "model": "JOHN DEERE 6115 RC",
-      "brand": "JOHN DEERE",
-      "power": "115 ch",
-      "hours": "6380 h",
-      "price": "45 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6115rc-6645-1.jpg",
-      "characteristics": {
-        "Marque": "JOHN DEERE",
-        "Modèle": "6115 RC",
-        "État": "Occasion - Très bon état",
-        "Année": "2019",
-        "Heures": "6380 h",
-        "Puissance": "115 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "340 85 28",
-        "Usure pneus avant": "50%",
-        "Dimension pneus arrière": "420 85 38",
-        "Usure pneus arrière": "50%"
       }
     },
     {
@@ -513,52 +513,6 @@
         "Usure pneus avant": "20%",
         "Dimension pneus arrière": "340 85 38",
         "Usure pneus arrière": "20%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11202-claas-arion-620-cis.html",
-      "model": "CLAAS ARION 620 CIS",
-      "brand": "CLAAS",
-      "power": "150 ch",
-      "hours": "3075 h",
-      "price": "62 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-arion-620-cis-6333-1.jpg",
-      "characteristics": {
-        "Marque": "CLAAS",
-        "Modèle": "ARION 620 CIS",
-        "État": "Occasion - Très bon état",
-        "Année": "2017",
-        "Heures": "3075 h",
-        "Puissance": "150 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "FULL POWERSHIFT",
-        "Dimension pneus avant": "480 70 28",
-        "Usure pneus avant": "10%",
-        "Dimension pneus arrière": "580 70 38",
-        "Usure pneus arrière": "10%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11200-claas-arion-420-cis.html",
-      "model": "CLAAS ARION 420 CIS",
-      "brand": "CLAAS",
-      "power": "100 ch",
-      "hours": "5160 h",
-      "price": "37 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-arion-420-cis-6642-1.jpg",
-      "characteristics": {
-        "Marque": "CLAAS",
-        "Modèle": "ARION 420 CIS",
-        "État": "Occasion - Très bon état",
-        "Année": "2017",
-        "Heures": "5160 h",
-        "Puissance": "100 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "380 70 28",
-        "Usure pneus avant": "70%",
-        "Dimension pneus arrière": "480 70 38",
-        "Usure pneus arrière": "50%"
       }
     },
     {
