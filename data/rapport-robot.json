@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-05T10:42:54Z",
+  "started_at": "2026-12-06T10:23:45Z",
   "roots": [
     {
       "path": "/tracteurs-materiels/tracteurs/",
@@ -19,9 +19,9 @@
   ],
   "errors": [],
   "mode": "léger",
-  "fiches_lues": 35,
-  "fiches_reprises": 219,
-  "nouvelles_annonces": 1,
+  "fiches_lues": 43,
+  "fiches_reprises": 211,
+  "nouvelles_annonces": 0,
   "counts": {
     "tracteurs": 181,
     "materiels": 73
