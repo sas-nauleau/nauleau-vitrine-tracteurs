@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-06T10:26:41Z",
-  "count": 181,
+  "updated_at": "2026-12-07T11:37:01Z",
+  "count": 183,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11281-fendt-312-vario-tms.html",
+      "model": "FENDT 312 VARIO TMS",
+      "brand": "FENDT",
+      "power": "120 ch",
+      "hours": "2120 h",
+      "price": "75 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-312-6702-1.jpg",
+      "characteristics": {
+        "Marque": "FENDT",
+        "Modèle": "312 VARIO TMS",
+        "État": "Occasion - Très bon état",
+        "Année": "2012",
+        "Heures": "2120 h",
+        "Puissance": "120 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "VARIATION CONTINUE",
+        "Dimension pneus avant": "480 65 24",
+        "Usure pneus avant": "40%",
+        "Dimension pneus arrière": "540 65 38",
+        "Usure pneus arrière": "30%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11280-massey-ferguson-7716-dyna-6.html",
+      "model": "MASSEY FERGUSON 7716 DYNA 6",
+      "brand": "MASSEY FERGUSON",
+      "power": "160 ch",
+      "hours": "5966 h",
+      "price": "65 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-massey-ferguson-7716-dyna-6-6220-1.jpg",
+      "characteristics": {
+        "Marque": "MASSEY FERGUSON",
+        "Modèle": "7716 DYNA 6",
+        "État": "Occasion - Très bon état",
+        "Année": "2017",
+        "Heures": "5966 h",
+        "Puissance": "160 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "480/70R28",
+        "Usure pneus avant": "20%",
+        "Dimension pneus arrière": "580/70R38",
+        "Usure pneus arrière": "20%",
+        "Vitesse maxi": "42 Km/h"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11262-claas-arion-620-cis.html",
       "model": "CLAAS ARION 620 CIS",
