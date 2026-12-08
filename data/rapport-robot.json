@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-07T11:34:14Z",
+  "started_at": "2026-12-08T13:13:51Z",
   "roots": [
     {
       "path": "/tracteurs-materiels/tracteurs/",
@@ -9,22 +9,22 @@
     {
       "path": "/tracteurs-materiels/",
       "pages": 12,
-      "products": 259
+      "products": 258
     },
     {
       "path": "/tracteurs-materiels/materiels/",
-      "pages": 5,
-      "products": 76
+      "pages": 4,
+      "products": 75
     }
   ],
   "errors": [],
   "mode": "léger",
-  "fiches_lues": 37,
-  "fiches_reprises": 222,
-  "nouvelles_annonces": 6,
+  "fiches_lues": 47,
+  "fiches_reprises": 211,
+  "nouvelles_annonces": 0,
   "counts": {
     "tracteurs": 183,
-    "materiels": 76
+    "materiels": 75
   },
   "supabase": "ok",
   "mises_hors_ligne": {

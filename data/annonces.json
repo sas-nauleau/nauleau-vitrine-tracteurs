@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T11:37:01Z",
-  "count": 259,
+  "updated_at": "2026-12-08T13:17:04Z",
+  "count": 258,
   "counts": {
     "tracteurs": 183,
-    "materiels": 76
+    "materiels": 75
   },
   "listings": [
     {
@@ -4964,7 +4964,7 @@
       "power": "110 ch",
       "hours": "1450 h",
       "price": "70 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur_occasion_new_holland_t5110_auto_command_3989_1.jpeg",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-new-holland-t5110-auto-command-3989-1-1.jpg",
       "characteristics": {
         "Marque": "NEW HOLLAND",
         "Modèle": "T5.110 AUTO COMMAND",
@@ -5915,25 +5915,6 @@
       "sort_order": 43
     },
     {
-      "id": "10347",
-      "category": "materiels",
-      "subcategory": null,
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/materiels/10347-kuhn-porte-a-court.html",
-      "model": "KUHN PORTE A COURT",
-      "brand": "KUHN",
-      "power": null,
-      "hours": null,
-      "price": "1 850,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/porte-a-court-occasion-kuhn-herse-hr302-hr303-5461-1.jpg",
-      "characteristics": {
-        "Type": "Porte à court",
-        "Marque": "KUHN",
-        "État": "Neuf",
-        "Année": "2025"
-      },
-      "sort_order": 44
-    },
-    {
       "id": "11282",
       "category": "materiels",
       "subcategory": null,
@@ -5951,7 +5932,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2023"
       },
-      "sort_order": 45
+      "sort_order": 44
     },
     {
       "id": "11108",
@@ -5971,7 +5952,7 @@
         "État": "Occasion - Bon état",
         "Année": "1998"
       },
-      "sort_order": 46
+      "sort_order": 45
     },
     {
       "id": "11135",
@@ -5991,7 +5972,7 @@
         "État": "Occasion - Bon état",
         "Année": "2002"
       },
-      "sort_order": 47
+      "sort_order": 46
     },
     {
       "id": "11150",
@@ -6011,7 +5992,7 @@
         "État": "Occasion - État moyen",
         "Année": "1993"
       },
-      "sort_order": 48
+      "sort_order": 47
     },
     {
       "id": "10846",
@@ -6031,7 +6012,7 @@
         "État": "Neuf",
         "Année": "2026"
       },
-      "sort_order": 49
+      "sort_order": 48
     },
     {
       "id": "11216",
@@ -6054,7 +6035,7 @@
         "Hauteur de levage": "6.00 M",
         "Capacité de levage": "2.7 T"
       },
-      "sort_order": 50
+      "sort_order": 49
     },
     {
       "id": "11024",
@@ -6077,7 +6058,7 @@
         "Hauteur de levage": "6",
         "Capacité de levage": "3.4"
       },
-      "sort_order": 51
+      "sort_order": 50
     },
     {
       "id": "10858",
@@ -6100,7 +6081,7 @@
         "Hauteur de levage": "18 M",
         "Capacité de levage": "4 T"
       },
-      "sort_order": 52
+      "sort_order": 51
     },
     {
       "id": "10851",
@@ -6123,7 +6104,7 @@
         "Hauteur de levage": "6 M",
         "Capacité de levage": "2.5 T"
       },
-      "sort_order": 53
+      "sort_order": 52
     },
     {
       "id": "10836",
@@ -6146,7 +6127,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.2 T"
       },
-      "sort_order": 54
+      "sort_order": 53
     },
     {
       "id": "10420",
@@ -6168,7 +6149,7 @@
         "Heures": "7500 h",
         "Puissance": "80"
       },
-      "sort_order": 55
+      "sort_order": 54
     },
     {
       "id": "10609",
@@ -6191,7 +6172,7 @@
         "Puissance": "270",
         "Pneumatiques": "800 65 32"
       },
-      "sort_order": 56
+      "sort_order": 55
     },
     {
       "id": "10904",
@@ -6214,7 +6195,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.5 T"
       },
-      "sort_order": 57
+      "sort_order": 56
     },
     {
       "id": "11201",
@@ -6238,7 +6219,7 @@
         "Hauteur de levage": "3.6 M",
         "Capacité de levage": "2.00 T"
       },
-      "sort_order": 58
+      "sort_order": 57
     },
     {
       "id": "9952",
@@ -6262,7 +6243,7 @@
         "Hauteur de levage": "3.60 M",
         "Capacité de levage": "2.50 T"
       },
-      "sort_order": 59
+      "sort_order": 58
     },
     {
       "id": "10758",
@@ -6282,7 +6263,7 @@
         "État": "Occasion - Bon état",
         "Année": "1990"
       },
-      "sort_order": 60
+      "sort_order": 59
     },
     {
       "id": "10930",
@@ -6302,7 +6283,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2014"
       },
-      "sort_order": 61
+      "sort_order": 60
     },
     {
       "id": "11165",
@@ -6324,7 +6305,7 @@
         "Heures": "3700 h",
         "Puissance": "170"
       },
-      "sort_order": 62
+      "sort_order": 61
     },
     {
       "id": "11248",
@@ -6344,7 +6325,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2013"
       },
-      "sort_order": 63
+      "sort_order": 62
     },
     {
       "id": "11102",
@@ -6364,7 +6345,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2020"
       },
-      "sort_order": 64
+      "sort_order": 63
     },
     {
       "id": "11235",
@@ -6384,7 +6365,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2017"
       },
-      "sort_order": 65
+      "sort_order": 64
     },
     {
       "id": "10759",
@@ -6404,7 +6385,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2023"
       },
-      "sort_order": 66
+      "sort_order": 65
     },
     {
       "id": "11241",
@@ -6425,7 +6406,7 @@
         "Année": "2011",
         "Pneumatiques": "TRELLEBORG 360/65R16"
       },
-      "sort_order": 67
+      "sort_order": 66
     },
     {
       "id": "10927",
@@ -6445,7 +6426,7 @@
         "État": "Occasion - Bon état",
         "Année": "2009"
       },
-      "sort_order": 68
+      "sort_order": 67
     },
     {
       "id": "10821",
@@ -6465,7 +6446,7 @@
         "État": "Occasion - État moyen",
         "Année": "2007"
       },
-      "sort_order": 69
+      "sort_order": 68
     },
     {
       "id": "10412",
@@ -6485,7 +6466,7 @@
         "État": "Occasion - Bon état",
         "Année": "1998"
       },
-      "sort_order": 70
+      "sort_order": 69
     },
     {
       "id": "10847",
@@ -6505,7 +6486,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2021"
       },
-      "sort_order": 71
+      "sort_order": 70
     },
     {
       "id": "10417",
@@ -6524,7 +6505,7 @@
         "Modèle": "75",
         "État": "Occasion - Bon état"
       },
-      "sort_order": 72
+      "sort_order": 71
     },
     {
       "id": "11224",
@@ -6545,7 +6526,7 @@
         "Année": "2017",
         "Heures": "3565 h"
       },
-      "sort_order": 73
+      "sort_order": 72
     },
     {
       "id": "11168",
@@ -6566,7 +6547,7 @@
         "Année": "2014",
         "Heures": "3553 h"
       },
-      "sort_order": 74
+      "sort_order": 73
     },
     {
       "id": "10564",
@@ -6590,7 +6571,7 @@
         "Hauteur de levage": "6.00 M",
         "Capacité de levage": "2.50 T"
       },
-      "sort_order": 75
+      "sort_order": 74
     }
   ]
 }
