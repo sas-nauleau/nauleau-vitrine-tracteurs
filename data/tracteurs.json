@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T13:17:04Z",
-  "count": 183,
+  "updated_at": "2026-12-09T14:56:11Z",
+  "count": 180,
   "tractors": [
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11281-fendt-312-vario-tms.html",
@@ -70,29 +70,6 @@
         "Usure pneus avant": "25%",
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "25%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11260-valtra-n121-hitech.html",
-      "model": "VALTRA N121 HITECH",
-      "brand": "VALTRA",
-      "power": "130 ch",
-      "hours": "7460 h",
-      "price": "35 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-n121-hitech-6675-1.jpg",
-      "characteristics": {
-        "Marque": "VALTRA",
-        "Modèle": "N121 HITECH",
-        "État": "Occasion - Très bon état",
-        "Année": "2011",
-        "Heures": "7460 h",
-        "Puissance": "130 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "380 85 028",
-        "Usure pneus avant": "30%",
-        "Dimension pneus arrière": "460 85 38",
-        "Usure pneus arrière": "30%"
       }
     },
     {
@@ -632,28 +609,6 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11187-valtra-n122-versu.html",
-      "model": "VALTRA N122 VERSU",
-      "brand": "VALTRA",
-      "power": "120 ch",
-      "hours": "6980 h",
-      "price": "35 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-n122-versu-6585-1.jpg",
-      "characteristics": {
-        "Marque": "VALTRA",
-        "Modèle": "N122 VERSU",
-        "Année": "2009",
-        "Heures": "6980 h",
-        "Puissance": "120 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "380 85 28",
-        "Usure pneus avant": "65%",
-        "Dimension pneus arrière": "460 85 38",
-        "Usure pneus arrière": "65%"
-      }
-    },
-    {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11181-new-holland-t7190-rc.html",
       "model": "NEW HOLLAND T7.190 RC",
       "brand": "NEW HOLLAND",
@@ -860,30 +815,6 @@
         "Boîte de vitesses": "VARIATION CONTINUE",
         "Dimension pneus avant": "600 70 30",
         "Usure pneus avant": "40%",
-        "Dimension pneus arrière": "650 85 38",
-        "Usure pneus arrière": "40%",
-        "Vitesse maxi": "50 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11161-fendt-933-profi-plus.html",
-      "model": "FENDT 933 PROFI PLUS",
-      "brand": "FENDT",
-      "power": "330 ch",
-      "hours": "5120 h",
-      "price": "135 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-933-profi-plus-6601-1.jpg",
-      "characteristics": {
-        "Marque": "FENDT",
-        "Modèle": "933 PROFI PLUS",
-        "État": "Occasion - Très bon état",
-        "Année": "2021",
-        "Heures": "5120 h",
-        "Puissance": "330 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "600 65 34",
-        "Usure pneus avant": "20%",
         "Dimension pneus arrière": "650 85 38",
         "Usure pneus arrière": "40%",
         "Vitesse maxi": "50 Km/h"
