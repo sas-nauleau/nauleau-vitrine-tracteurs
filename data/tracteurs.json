@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-10T16:54:59Z",
-  "count": 180,
+  "updated_at": "2026-12-11T18:14:00Z",
+  "count": 183,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11291-deutz-fahr-d-6206.html",
+      "model": "DEUTZ-FAHR D 6206",
+      "brand": "DEUTZ-FAHR",
+      "power": "60 ch",
+      "hours": null,
+      "price": "6 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-deutz-d-6206-6126-1.jpg",
+      "characteristics": {
+        "Marque": "DEUTZ-FAHR",
+        "Modèle": "D 6206",
+        "État": "Occasion - Prévoir des réparations",
+        "Année": "1979",
+        "Puissance": "60 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "MECANIQUE",
+        "Dimension pneus avant": "7.50x20",
+        "Usure pneus avant": "85%",
+        "Dimension pneus arrière": "16.9.28",
+        "Usure pneus arrière": "65%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11290-john-deere-6140m.html",
+      "model": "JOHN DEERE 6140M",
+      "brand": "JOHN DEERE",
+      "power": "140 ch",
+      "hours": "4072 h",
+      "price": "62 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6140m-6740-1.jpg",
+      "characteristics": {
+        "Marque": "JOHN DEERE",
+        "Modèle": "6140M",
+        "État": "Occasion - Très bon état",
+        "Année": "2016",
+        "Heures": "4072 h",
+        "Puissance": "140 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "480/70R28",
+        "Usure pneus avant": "50%",
+        "Dimension pneus arrière": "580/70R38",
+        "Usure pneus arrière": "60%",
+        "Vitesse maxi": "42 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11289-fendt-310-vario-s4-profi.html",
+      "model": "FENDT 310 VARIO S4 PROFI",
+      "brand": "FENDT",
+      "power": "110 ch",
+      "hours": "4055 h",
+      "price": "60 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-310-profi-6738-1.jpg",
+      "characteristics": {
+        "Marque": "FENDT",
+        "Modèle": "310 VARIO S4 PROFI",
+        "État": "Occasion - Très bon état",
+        "Année": "2017",
+        "Heures": "4055 h",
+        "Puissance": "110 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "VARIATION CONTINUE",
+        "Dimension pneus avant": "210/95R32",
+        "Usure pneus avant": "10%",
+        "Dimension pneus arrière": "270/95R46",
+        "Usure pneus arrière": "20%",
+        "Vitesse maxi": "43 Km/h"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11287-fendt-311.html",
       "model": "FENDT 311",
