@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-13T16:02:39Z",
+  "updated_at": "2026-12-14T17:29:32Z",
   "count": 183,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11293-new-holland-m100.html",
+      "model": "NEW HOLLAND M100",
+      "brand": "NEW HOLLAND",
+      "power": "100 ch",
+      "hours": "13950 h",
+      "price": "22 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-new-holland-m100-6723-1.jpg",
+      "characteristics": {
+        "Marque": "NEW HOLLAND",
+        "Modèle": "M100",
+        "État": "Occasion - Bon état",
+        "Année": "1998",
+        "Heures": "13950 h",
+        "Puissance": "100 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "420/70R28",
+        "Usure pneus avant": "70%",
+        "Dimension pneus arrière": "600/65R38",
+        "Usure pneus arrière": "5%",
+        "Vitesse maxi": "35 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11292-claas-axion-850-cmatic.html",
+      "model": "CLAAS AXION 850 CMATIC",
+      "brand": "CLAAS",
+      "power": "250 ch",
+      "hours": "1510 h",
+      "price": "135 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-axion-850-cmatic-6749-1.jpg",
+      "characteristics": {
+        "Marque": "CLAAS",
+        "Modèle": "AXION 850 CMATIC",
+        "État": "Occasion - Très bon état",
+        "Année": "2021",
+        "Heures": "1510 h",
+        "Puissance": "250 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "VARIATION CONTINUE",
+        "Dimension pneus avant": "540/65R30",
+        "Usure pneus avant": "30%",
+        "Dimension pneus arrière": "650/65R42",
+        "Usure pneus arrière": "30%",
+        "Vitesse maxi": "45 Km/h"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11291-deutz-fahr-d-6206.html",
       "model": "DEUTZ-FAHR D 6206",
@@ -329,30 +377,6 @@
         "Usure pneus avant": "50%",
         "Dimension pneus arrière": "460 85 38",
         "Usure pneus arrière": "50%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11236-new-holland-t7220-ac.html",
-      "model": "NEW HOLLAND T7.220 AC",
-      "brand": "NEW HOLLAND",
-      "power": "180 ch",
-      "hours": "1300 h",
-      "price": "85 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-new-holland-t7220-ac-6712-1.jpg",
-      "characteristics": {
-        "Marque": "NEW HOLLAND",
-        "Modèle": "T7.220 AC",
-        "État": "Occasion - Très bon état",
-        "Année": "2015",
-        "Heures": "1300 h",
-        "Puissance": "180 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "650 60 30",
-        "Usure pneus avant": "20%",
-        "Dimension pneus arrière": "710 60 42",
-        "Usure pneus arrière": "20%",
-        "Vitesse maxi": "40 Km/h"
       }
     },
     {
@@ -2890,30 +2914,6 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10666-claas-axion-800-cis.html",
-      "model": "CLAAS AXION 800 CIS",
-      "brand": "CLAAS",
-      "power": "200 ch",
-      "hours": "525 h",
-      "price": "110 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-axion-800-cis-6119-1.jpeg",
-      "characteristics": {
-        "Marque": "CLAAS",
-        "Modèle": "AXION 800 CIS",
-        "État": "Occasion - Très bon état",
-        "Année": "2023",
-        "Heures": "525 h",
-        "Puissance": "200 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "600 65 28",
-        "Usure pneus avant": "10%",
-        "Dimension pneus arrière": "650 75 38",
-        "Usure pneus arrière": "10%",
-        "Vitesse maxi": "45 Km/h"
-      }
-    },
-    {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10664-kubota-m5091-dthq.html",
       "model": "KUBOTA M5091 DTHQ",
       "brand": "KUBOTA",
@@ -3564,7 +3564,7 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10393-deutz-agrotron-6150-rc-shift.html",
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10393-deutz-agrotron-6150-c-shift.html",
       "model": "DEUTZ-FAHR AGROTRON 6150 RC-SHIFT",
       "brand": "DEUTZ-FAHR",
       "power": "150 ch",
@@ -3824,7 +3824,7 @@
       "brand": "NEW HOLLAND",
       "power": "200 ch",
       "hours": "1150 h",
-      "price": "129 000,00 € HT",
+      "price": "119 000,00 € HT",
       "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-new-holland-t7245-auto-command-5699-1.jpg",
       "characteristics": {
         "Marque": "NEW HOLLAND",
