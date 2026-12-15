@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-14T17:29:32Z",
-  "count": 183,
+  "updated_at": "2026-12-15T21:45:04Z",
+  "count": 182,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11297-claas-arion-630.html",
+      "model": "CLAAS ARION 630",
+      "brand": "CLAAS",
+      "power": "145 ch",
+      "hours": "11800 h",
+      "price": "22 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-arion-630-6754-1.jpg",
+      "characteristics": {
+        "Marque": "CLAAS",
+        "Modèle": "ARION 630",
+        "État": "Occasion - Bon état",
+        "Année": "2009",
+        "Heures": "11800 h",
+        "Puissance": "145 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "540/65r28",
+        "Usure pneus avant": "80%",
+        "Dimension pneus arrière": "580/70r38",
+        "Usure pneus arrière": "70%",
+        "Vitesse maxi": "40 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11296-kubota-m135gx-iii.html",
+      "model": "KUBOTA M135GX-III",
+      "brand": "KUBOTA",
+      "power": "135 ch",
+      "hours": "4700 h",
+      "price": "29 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-kubota-m135-gx-6371-1.jpg",
+      "characteristics": {
+        "Marque": "KUBOTA",
+        "Modèle": "M135GX-III",
+        "État": "Occasion - Bon état",
+        "Année": "2020",
+        "Heures": "4700 h",
+        "Puissance": "135 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "SEMI POWERSHIFT",
+        "Dimension pneus avant": "400/80R24",
+        "Usure pneus avant": "60%",
+        "Dimension pneus arrière": "480/80R38",
+        "Usure pneus arrière": "40%"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11293-new-holland-m100.html",
       "model": "NEW HOLLAND M100",
@@ -681,29 +728,6 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11194-new-holland-t7040-pc.html",
-      "model": "NEW HOLLAND T7040 PC",
-      "brand": "NEW HOLLAND",
-      "power": "200 ch",
-      "hours": "5300 h",
-      "price": "50 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-new-holland-t7040-6600-1.jpg",
-      "characteristics": {
-        "Marque": "NEW HOLLAND",
-        "Modèle": "T7040 PC",
-        "État": "Occasion - Très bon état",
-        "Année": "2011",
-        "Heures": "5300 h",
-        "Puissance": "200 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "FULL POWERSHIFT",
-        "Dimension pneus avant": "600 65 28",
-        "Usure pneus avant": "30%",
-        "Dimension pneus arrière": "650 75 38",
-        "Usure pneus arrière": "30%"
-      }
-    },
-    {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11192-new-holland-tvt-190.html",
       "model": "NEW HOLLAND TVT 190",
       "brand": "NEW HOLLAND",
@@ -1376,29 +1400,6 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "30%",
         "Vitesse maxi": "50 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11101-kubota-m5111.html",
-      "model": "KUBOTA M5111",
-      "brand": "KUBOTA",
-      "power": "110 ch",
-      "hours": "2280 h",
-      "price": "37 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-kubota-m5111-6530-1.jpg",
-      "characteristics": {
-        "Marque": "KUBOTA",
-        "Modèle": "M5111",
-        "État": "Occasion - Très bon état",
-        "Année": "2019",
-        "Heures": "2280 h",
-        "Puissance": "110 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "MECANIQUE",
-        "Dimension pneus avant": "360 70 24",
-        "Usure pneus avant": "5%",
-        "Dimension pneus arrière": "480 70 34",
-        "Usure pneus arrière": "5%"
       }
     },
     {
@@ -3163,29 +3164,6 @@
         "Usure pneus avant": "5%",
         "Dimension pneus arrière": "520 85 38",
         "Usure pneus arrière": "5%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10555-john-deere-6830.html",
-      "model": "JOHN DEERE 6830 POWER QUAD",
-      "brand": "JOHN DEERE",
-      "power": "145 ch",
-      "hours": "6430 h",
-      "price": "54 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6830-power-quad-6020-1.jpg",
-      "characteristics": {
-        "Marque": "JOHN DEERE",
-        "Modèle": "6830 POWER QUAD",
-        "État": "Occasion - Très bon état",
-        "Année": "2011",
-        "Heures": "6430 h",
-        "Puissance": "145 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "480 70 28",
-        "Usure pneus avant": "50%",
-        "Dimension pneus arrière": "580 70 38",
-        "Usure pneus arrière": "35%"
       }
     },
     {
