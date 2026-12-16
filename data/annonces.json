@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T21:45:04Z",
-  "count": 256,
+  "updated_at": "2026-12-16T13:32:07Z",
+  "count": 259,
   "counts": {
     "tracteurs": 182,
-    "materiels": 74
+    "materiels": 77
   },
   "listings": [
     {
@@ -5275,6 +5275,26 @@
       "sort_order": 14
     },
     {
+      "id": "11299",
+      "category": "materiels",
+      "subcategory": null,
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/materiels/11299-duro-df-36.html",
+      "model": "DURO DF 36",
+      "brand": "DURO",
+      "power": null,
+      "hours": null,
+      "price": "4 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/decompacteur-occasion-duro-df36-6769-1.jpg",
+      "characteristics": {
+        "Type": "Décompacteur",
+        "Marque": "DURO",
+        "Modèle": "DF 36",
+        "État": "Occasion - Très bon état",
+        "Année": "2004"
+      },
+      "sort_order": 15
+    },
+    {
       "id": "10877",
       "category": "materiels",
       "subcategory": null,
@@ -5293,7 +5313,7 @@
         "Année": "2005",
         "Heures": "4700 h"
       },
-      "sort_order": 15
+      "sort_order": 16
     },
     {
       "id": "9810",
@@ -5317,7 +5337,7 @@
         "Hauteur de levage": "4.00 M",
         "Capacité de levage": "4 T"
       },
-      "sort_order": 16
+      "sort_order": 17
     },
     {
       "id": "11140",
@@ -5337,7 +5357,7 @@
         "État": "Occasion - État moyen",
         "Année": "2007"
       },
-      "sort_order": 17
+      "sort_order": 18
     },
     {
       "id": "11021",
@@ -5359,7 +5379,7 @@
         "Heures": "2700 h",
         "Puissance": "40"
       },
-      "sort_order": 18
+      "sort_order": 19
     },
     {
       "id": "10127",
@@ -5379,7 +5399,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2002"
       },
-      "sort_order": 19
+      "sort_order": 20
     },
     {
       "id": "10326",
@@ -5399,7 +5419,7 @@
         "État": "Occasion - Très bon état",
         "Année": "1997"
       },
-      "sort_order": 20
+      "sort_order": 21
     },
     {
       "id": "11247",
@@ -5419,7 +5439,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2019"
       },
-      "sort_order": 21
+      "sort_order": 22
     },
     {
       "id": "11249",
@@ -5439,7 +5459,7 @@
         "État": "Occasion - Bon état",
         "Année": "2016"
       },
-      "sort_order": 22
+      "sort_order": 23
     },
     {
       "id": "10894",
@@ -5460,7 +5480,7 @@
         "Année": "2005",
         "Heures": "690 h"
       },
-      "sort_order": 23
+      "sort_order": 24
     },
     {
       "id": "11191",
@@ -5482,7 +5502,7 @@
         "Heures": "0 h",
         "Puissance": "9.5"
       },
-      "sort_order": 24
+      "sort_order": 25
     },
     {
       "id": "10835",
@@ -5503,7 +5523,7 @@
         "Année": "2011",
         "Heures": "4600 h"
       },
-      "sort_order": 25
+      "sort_order": 26
     },
     {
       "id": "11283",
@@ -5524,7 +5544,7 @@
         "Année": "2018",
         "Heures": "4100 h"
       },
-      "sort_order": 26
+      "sort_order": 27
     },
     {
       "id": "10477",
@@ -5545,7 +5565,7 @@
         "Année": "2024",
         "Heures": "9 h"
       },
-      "sort_order": 27
+      "sort_order": 28
     },
     {
       "id": "11046",
@@ -5565,7 +5585,7 @@
         "État": "Occasion - Bon état",
         "Année": "2016"
       },
-      "sort_order": 28
+      "sort_order": 29
     },
     {
       "id": "11189",
@@ -5587,7 +5607,7 @@
         "Heures": "2588 h",
         "Puissance": "50"
       },
-      "sort_order": 29
+      "sort_order": 30
     },
     {
       "id": "11295",
@@ -5611,7 +5631,7 @@
         "Hauteur de levage": "5.00 M",
         "Capacité de levage": "2.00 T"
       },
-      "sort_order": 30
+      "sort_order": 31
     },
     {
       "id": "11211",
@@ -5633,7 +5653,7 @@
         "Hauteur de levage": "6 M",
         "Capacité de levage": "2.5 T"
       },
-      "sort_order": 31
+      "sort_order": 32
     },
     {
       "id": "9680",
@@ -5657,7 +5677,7 @@
         "Hauteur de levage": "10.5 m",
         "Capacité de levage": "3.30 T"
       },
-      "sort_order": 32
+      "sort_order": 33
     },
     {
       "id": "11026",
@@ -5678,7 +5698,7 @@
         "Année": "2012",
         "Heures": "2670 h"
       },
-      "sort_order": 33
+      "sort_order": 34
     },
     {
       "id": "10366",
@@ -5698,7 +5718,7 @@
         "État": "Occasion - Bon état",
         "Année": "2012"
       },
-      "sort_order": 34
+      "sort_order": 35
     },
     {
       "id": "10103",
@@ -5720,7 +5740,7 @@
         "Heures": "1488 h",
         "Puissance": "546"
       },
-      "sort_order": 35
+      "sort_order": 36
     },
     {
       "id": "11240",
@@ -5741,7 +5761,7 @@
         "Année": "2021",
         "Heures": "2480 h"
       },
-      "sort_order": 36
+      "sort_order": 37
     },
     {
       "id": "10914",
@@ -5762,7 +5782,7 @@
         "Année": "2017",
         "Heures": "2030 h"
       },
-      "sort_order": 37
+      "sort_order": 38
     },
     {
       "id": "10999",
@@ -5785,7 +5805,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.5 T"
       },
-      "sort_order": 38
+      "sort_order": 39
     },
     {
       "id": "11288",
@@ -5806,7 +5826,7 @@
         "Année": "2021",
         "Heures": "4400 h"
       },
-      "sort_order": 39
+      "sort_order": 40
     },
     {
       "id": "11197",
@@ -5826,7 +5846,27 @@
         "État": "Occasion - Bon état",
         "Année": "2003"
       },
-      "sort_order": 40
+      "sort_order": 41
+    },
+    {
+      "id": "11300",
+      "category": "materiels",
+      "subcategory": null,
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/materiels/11300-kuhn-kosma-ts.html",
+      "model": "KUHN KOSMA TS",
+      "brand": "KUHN",
+      "power": null,
+      "hours": null,
+      "price": "27 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/semoir-occasion-kuhn-kosma-ts-6780-1.jpg",
+      "characteristics": {
+        "Type": "Semoir monograine",
+        "Marque": "KUHN",
+        "Modèle": "KOSMA TS",
+        "État": "Occasion - Très bon état",
+        "Année": "2023"
+      },
+      "sort_order": 42
     },
     {
       "id": "10760",
@@ -5846,7 +5886,7 @@
         "État": "Occasion - Bon état",
         "Année": "1995"
       },
-      "sort_order": 41
+      "sort_order": 43
     },
     {
       "id": "11282",
@@ -5866,7 +5906,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2023"
       },
-      "sort_order": 42
+      "sort_order": 44
     },
     {
       "id": "11108",
@@ -5886,7 +5926,7 @@
         "État": "Occasion - Bon état",
         "Année": "1998"
       },
-      "sort_order": 43
+      "sort_order": 45
     },
     {
       "id": "11135",
@@ -5906,7 +5946,7 @@
         "État": "Occasion - Bon état",
         "Année": "2002"
       },
-      "sort_order": 44
+      "sort_order": 46
     },
     {
       "id": "11150",
@@ -5926,7 +5966,7 @@
         "État": "Occasion - État moyen",
         "Année": "1993"
       },
-      "sort_order": 45
+      "sort_order": 47
     },
     {
       "id": "11298",
@@ -5945,7 +5985,7 @@
         "Modèle": "SAPHIR 7 / 300 S B +  ZIRKON 8 / 300",
         "État": "Occasion - Bon état"
       },
-      "sort_order": 46
+      "sort_order": 48
     },
     {
       "id": "10846",
@@ -5965,7 +6005,7 @@
         "État": "Neuf",
         "Année": "2026"
       },
-      "sort_order": 47
+      "sort_order": 49
     },
     {
       "id": "11216",
@@ -5988,7 +6028,7 @@
         "Hauteur de levage": "6.00 M",
         "Capacité de levage": "2.7 T"
       },
-      "sort_order": 48
+      "sort_order": 50
     },
     {
       "id": "11024",
@@ -6011,7 +6051,7 @@
         "Hauteur de levage": "6",
         "Capacité de levage": "3.4"
       },
-      "sort_order": 49
+      "sort_order": 51
     },
     {
       "id": "10858",
@@ -6034,7 +6074,7 @@
         "Hauteur de levage": "18 M",
         "Capacité de levage": "4 T"
       },
-      "sort_order": 50
+      "sort_order": 52
     },
     {
       "id": "10851",
@@ -6057,7 +6097,7 @@
         "Hauteur de levage": "6 M",
         "Capacité de levage": "2.5 T"
       },
-      "sort_order": 51
+      "sort_order": 53
     },
     {
       "id": "10836",
@@ -6080,7 +6120,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.2 T"
       },
-      "sort_order": 52
+      "sort_order": 54
     },
     {
       "id": "10420",
@@ -6102,7 +6142,7 @@
         "Heures": "7500 h",
         "Puissance": "80"
       },
-      "sort_order": 53
+      "sort_order": 55
     },
     {
       "id": "10609",
@@ -6125,7 +6165,7 @@
         "Puissance": "270",
         "Pneumatiques": "800 65 32"
       },
-      "sort_order": 54
+      "sort_order": 56
     },
     {
       "id": "10904",
@@ -6148,7 +6188,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.5 T"
       },
-      "sort_order": 55
+      "sort_order": 57
     },
     {
       "id": "11201",
@@ -6172,7 +6212,7 @@
         "Hauteur de levage": "3.6 M",
         "Capacité de levage": "2.00 T"
       },
-      "sort_order": 56
+      "sort_order": 58
     },
     {
       "id": "9952",
@@ -6196,7 +6236,7 @@
         "Hauteur de levage": "3.60 M",
         "Capacité de levage": "2.50 T"
       },
-      "sort_order": 57
+      "sort_order": 59
     },
     {
       "id": "10758",
@@ -6216,7 +6256,7 @@
         "État": "Occasion - Bon état",
         "Année": "1990"
       },
-      "sort_order": 58
+      "sort_order": 60
     },
     {
       "id": "10930",
@@ -6236,7 +6276,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2014"
       },
-      "sort_order": 59
+      "sort_order": 61
     },
     {
       "id": "11165",
@@ -6258,7 +6298,7 @@
         "Heures": "3700 h",
         "Puissance": "170"
       },
-      "sort_order": 60
+      "sort_order": 62
     },
     {
       "id": "11248",
@@ -6278,7 +6318,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2013"
       },
-      "sort_order": 61
+      "sort_order": 63
     },
     {
       "id": "11102",
@@ -6298,7 +6338,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2020"
       },
-      "sort_order": 62
+      "sort_order": 64
     },
     {
       "id": "11235",
@@ -6318,7 +6358,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2017"
       },
-      "sort_order": 63
+      "sort_order": 65
     },
     {
       "id": "10759",
@@ -6338,7 +6378,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2023"
       },
-      "sort_order": 64
+      "sort_order": 66
     },
     {
       "id": "11241",
@@ -6359,7 +6399,7 @@
         "Année": "2011",
         "Pneumatiques": "TRELLEBORG 360/65R16"
       },
-      "sort_order": 65
+      "sort_order": 67
     },
     {
       "id": "10927",
@@ -6379,7 +6419,7 @@
         "État": "Occasion - Bon état",
         "Année": "2009"
       },
-      "sort_order": 66
+      "sort_order": 68
     },
     {
       "id": "10821",
@@ -6399,7 +6439,7 @@
         "État": "Occasion - État moyen",
         "Année": "2007"
       },
-      "sort_order": 67
+      "sort_order": 69
     },
     {
       "id": "10412",
@@ -6419,7 +6459,7 @@
         "État": "Occasion - Bon état",
         "Année": "1998"
       },
-      "sort_order": 68
+      "sort_order": 70
     },
     {
       "id": "10847",
@@ -6439,7 +6479,25 @@
         "État": "Occasion - Très bon état",
         "Année": "2021"
       },
-      "sort_order": 69
+      "sort_order": 71
+    },
+    {
+      "id": "11301",
+      "category": "materiels",
+      "subcategory": null,
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/materiels/11301-sulky-xeos-hd-sulky-cultiline-hr300019.html",
+      "model": "Sulky Xéos HD + Sulky Cultiline HR3000.19",
+      "brand": null,
+      "power": null,
+      "hours": null,
+      "price": "17 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/herse-occasion-sulky-hr300019-6770-9.jpg",
+      "characteristics": {
+        "Type": "Combiné de semis (herse + semoir, ...)",
+        "État": "Occasion - Très bon état",
+        "Année": "2014"
+      },
+      "sort_order": 72
     },
     {
       "id": "10417",
@@ -6458,7 +6516,7 @@
         "Modèle": "75",
         "État": "Occasion - Bon état"
       },
-      "sort_order": 70
+      "sort_order": 73
     },
     {
       "id": "11224",
@@ -6479,7 +6537,7 @@
         "Année": "2017",
         "Heures": "3565 h"
       },
-      "sort_order": 71
+      "sort_order": 74
     },
     {
       "id": "11168",
@@ -6500,7 +6558,7 @@
         "Année": "2014",
         "Heures": "3553 h"
       },
-      "sort_order": 72
+      "sort_order": 75
     },
     {
       "id": "10564",
@@ -6524,7 +6582,7 @@
         "Hauteur de levage": "6.00 M",
         "Capacité de levage": "2.50 T"
       },
-      "sort_order": 73
+      "sort_order": 76
     }
   ]
 }
