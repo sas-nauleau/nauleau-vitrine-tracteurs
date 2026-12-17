@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T13:32:07Z",
-  "count": 182,
+  "updated_at": "2026-12-17T08:30:22Z",
+  "count": 181,
   "tractors": [
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11297-claas-arion-630.html",
@@ -633,29 +633,6 @@
         "Usure pneus avant": "50%",
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "30%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11206-john-deere-5100m.html",
-      "model": "JOHN DEERE 5100M",
-      "brand": "JOHN DEERE",
-      "power": "100 ch",
-      "hours": "850 h",
-      "price": "52 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-5100m-6643-1.jpg",
-      "characteristics": {
-        "Marque": "JOHN DEERE",
-        "Modèle": "5100M",
-        "État": "Occasion - Très bon état",
-        "Année": "2024",
-        "Heures": "850 h",
-        "Puissance": "100 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "HI-LO",
-        "Dimension pneus avant": "380 85 24",
-        "Usure pneus avant": "15%",
-        "Dimension pneus arrière": "460 85 34",
-        "Usure pneus arrière": "15%"
       }
     },
     {
