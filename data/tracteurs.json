@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T08:30:22Z",
-  "count": 181,
+  "updated_at": "2026-12-18T08:18:36Z",
+  "count": 177,
   "tractors": [
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11297-claas-arion-630.html",
@@ -24,29 +24,6 @@
         "Dimension pneus arrière": "580/70r38",
         "Usure pneus arrière": "70%",
         "Vitesse maxi": "40 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11296-kubota-m135gx-iii.html",
-      "model": "KUBOTA M135GX-III",
-      "brand": "KUBOTA",
-      "power": "135 ch",
-      "hours": "4700 h",
-      "price": "29 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-kubota-m135-gx-6371-1.jpg",
-      "characteristics": {
-        "Marque": "KUBOTA",
-        "Modèle": "M135GX-III",
-        "État": "Occasion - Bon état",
-        "Année": "2020",
-        "Heures": "4700 h",
-        "Puissance": "135 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "400/80R24",
-        "Usure pneus avant": "60%",
-        "Dimension pneus arrière": "480/80R38",
-        "Usure pneus arrière": "40%"
       }
     },
     {
@@ -215,30 +192,6 @@
       }
     },
     {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11280-massey-ferguson-7716-dyna-6.html",
-      "model": "MASSEY FERGUSON 7716 DYNA 6",
-      "brand": "MASSEY FERGUSON",
-      "power": "160 ch",
-      "hours": "5966 h",
-      "price": "65 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-massey-ferguson-7716-dyna-6-6220-1.jpg",
-      "characteristics": {
-        "Marque": "MASSEY FERGUSON",
-        "Modèle": "7716 DYNA 6",
-        "État": "Occasion - Très bon état",
-        "Année": "2017",
-        "Heures": "5966 h",
-        "Puissance": "160 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "480/70R28",
-        "Usure pneus avant": "20%",
-        "Dimension pneus arrière": "580/70R38",
-        "Usure pneus arrière": "20%",
-        "Vitesse maxi": "42 Km/h"
-      }
-    },
-    {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11262-claas-arion-620-cis.html",
       "model": "CLAAS ARION 620 CIS",
       "brand": "CLAAS",
@@ -283,30 +236,6 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "20%",
         "Vitesse maxi": "50 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11258-john-deere-6534-premium.html",
-      "model": "JOHN DEERE 6534 PREMIUM",
-      "brand": "JOHN DEERE",
-      "power": "125 ch",
-      "hours": "4713 h",
-      "price": "55 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-john-deere-6534-premium-6690-1.jpg",
-      "characteristics": {
-        "Marque": "JOHN DEERE",
-        "Modèle": "6534 PREMIUM",
-        "État": "Occasion - Très bon état",
-        "Année": "2011",
-        "Heures": "4713 h",
-        "Puissance": "125 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "SEMI POWERSHIFT",
-        "Dimension pneus avant": "16.9.28",
-        "Usure pneus avant": "40%",
-        "Dimension pneus arrière": "20.8.38",
-        "Usure pneus arrière": "30%",
-        "Vitesse maxi": "42 Km/h"
       }
     },
     {
@@ -1330,29 +1259,6 @@
         "Usure pneus avant": "75%",
         "Dimension pneus arrière": "620 70 42",
         "Usure pneus arrière": "70%"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11106-fendt-718-profi.html",
-      "model": "FENDT 718 PROFI",
-      "brand": "FENDT",
-      "power": "180 ch",
-      "hours": "5450 h",
-      "price": "76 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-718-profi-6525-1.jpg",
-      "characteristics": {
-        "Marque": "FENDT",
-        "Modèle": "718 PROFI",
-        "État": "Occasion - Très bon état",
-        "Année": "2016",
-        "Heures": "5450 h",
-        "Puissance": "180 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "600 65 28",
-        "Usure pneus avant": "PNEUS NEUFS",
-        "Dimension pneus arrière": "650 65 42",
-        "Usure pneus arrière": "60%"
       }
     },
     {
@@ -3080,7 +2986,7 @@
       "brand": "NEW HOLLAND",
       "power": "200 ch",
       "hours": "6250 h",
-      "price": "57 500,00 € HT",
+      "price": "52 500,00 € HT",
       "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-new-holland-t7235-auto-command-5966-1.jpg",
       "characteristics": {
         "Marque": "NEW HOLLAND",
