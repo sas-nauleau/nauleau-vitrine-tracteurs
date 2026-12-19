@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T08:18:36Z",
-  "count": 254,
+  "updated_at": "2026-12-19T07:57:56Z",
+  "count": 251,
   "counts": {
-    "tracteurs": 177,
-    "materiels": 77
+    "tracteurs": 176,
+    "materiels": 75
   },
   "listings": [
     {
@@ -2461,34 +2461,6 @@
       "sort_order": 89
     },
     {
-      "id": "10820",
-      "category": "tracteurs",
-      "subcategory": null,
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10820-case-ih-maxxum-135-cvx.html",
-      "model": "CASE IH MAXXUM 135 CVX",
-      "brand": "CASE IH",
-      "power": "135 ch",
-      "hours": "510 h",
-      "price": "93 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-case-ih-maxxum-135-cvx-6263-1.jpg",
-      "characteristics": {
-        "Marque": "CASE IH",
-        "Modèle": "MAXXUM 135 CVX",
-        "État": "Occasion - Très bon état",
-        "Année": "2022",
-        "Heures": "510 h",
-        "Puissance": "135 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "480 70 28",
-        "Usure pneus avant": "5%",
-        "Dimension pneus arrière": "580 70 38",
-        "Usure pneus arrière": "5%",
-        "Vitesse maxi": "40 Km/h"
-      },
-      "sort_order": 90
-    },
-    {
       "id": "10819",
       "category": "tracteurs",
       "subcategory": null,
@@ -2513,7 +2485,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "35%"
       },
-      "sort_order": 91
+      "sort_order": 90
     },
     {
       "id": "10812",
@@ -2540,7 +2512,7 @@
         "Dimension pneus arrière": "270 95 48",
         "Usure pneus arrière": "15%"
       },
-      "sort_order": 92
+      "sort_order": 91
     },
     {
       "id": "10809",
@@ -2567,7 +2539,7 @@
         "Dimension pneus arrière": "18 4R 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 93
+      "sort_order": 92
     },
     {
       "id": "10793",
@@ -2595,7 +2567,7 @@
         "Usure pneus arrière": "50%",
         "Vitesse maxi": "40 Km/h"
       },
-      "sort_order": 94
+      "sort_order": 93
     },
     {
       "id": "10792",
@@ -2622,7 +2594,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 95
+      "sort_order": 94
     },
     {
       "id": "10776",
@@ -2649,7 +2621,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 96
+      "sort_order": 95
     },
     {
       "id": "10773",
@@ -2677,7 +2649,7 @@
         "Usure pneus arrière": "50%",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 97
+      "sort_order": 96
     },
     {
       "id": "10769",
@@ -2704,7 +2676,7 @@
         "Dimension pneus arrière": "16.9.30",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 98
+      "sort_order": 97
     },
     {
       "id": "10755",
@@ -2732,7 +2704,7 @@
         "Usure pneus arrière": "50%",
         "Vitesse maxi": "30 Km/h"
       },
-      "sort_order": 99
+      "sort_order": 98
     },
     {
       "id": "10754",
@@ -2759,7 +2731,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 100
+      "sort_order": 99
     },
     {
       "id": "10753",
@@ -2786,7 +2758,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 101
+      "sort_order": 100
     },
     {
       "id": "10749",
@@ -2814,7 +2786,7 @@
         "Usure pneus arrière": "20%",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 102
+      "sort_order": 101
     },
     {
       "id": "10744",
@@ -2841,7 +2813,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "45%"
       },
-      "sort_order": 103
+      "sort_order": 102
     },
     {
       "id": "10743",
@@ -2868,7 +2840,7 @@
         "Dimension pneus arrière": "710 70 38",
         "Usure pneus arrière": "65%"
       },
-      "sort_order": 104
+      "sort_order": 103
     },
     {
       "id": "10741",
@@ -2895,7 +2867,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "35%"
       },
-      "sort_order": 105
+      "sort_order": 104
     },
     {
       "id": "10736",
@@ -2923,7 +2895,7 @@
         "Usure pneus arrière": "NEUFS",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 106
+      "sort_order": 105
     },
     {
       "id": "10732",
@@ -2950,7 +2922,7 @@
         "Dimension pneus arrière": "650 75 38",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 107
+      "sort_order": 106
     },
     {
       "id": "10729",
@@ -2978,7 +2950,7 @@
         "Usure pneus arrière": "30%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 108
+      "sort_order": 107
     },
     {
       "id": "10728",
@@ -3006,7 +2978,7 @@
         "Usure pneus arrière": "30%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 109
+      "sort_order": 108
     },
     {
       "id": "10727",
@@ -3033,7 +3005,7 @@
         "Dimension pneus arrière": "520 70 34",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 110
+      "sort_order": 109
     },
     {
       "id": "10725",
@@ -3061,7 +3033,7 @@
         "Usure pneus arrière": "30%",
         "Vitesse maxi": "56 Km/h"
       },
-      "sort_order": 111
+      "sort_order": 110
     },
     {
       "id": "10707",
@@ -3088,7 +3060,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "35%"
       },
-      "sort_order": 112
+      "sort_order": 111
     },
     {
       "id": "10706",
@@ -3115,7 +3087,7 @@
         "Dimension pneus arrière": "520 85 38",
         "Usure pneus arrière": "25%"
       },
-      "sort_order": 113
+      "sort_order": 112
     },
     {
       "id": "10703",
@@ -3142,7 +3114,7 @@
         "Dimension pneus arrière": "520 85 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 114
+      "sort_order": 113
     },
     {
       "id": "10698",
@@ -3170,7 +3142,7 @@
         "Usure pneus arrière": "40%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 115
+      "sort_order": 114
     },
     {
       "id": "10687",
@@ -3197,7 +3169,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "40%"
       },
-      "sort_order": 116
+      "sort_order": 115
     },
     {
       "id": "10685",
@@ -3224,7 +3196,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "30%"
       },
-      "sort_order": 117
+      "sort_order": 116
     },
     {
       "id": "10684",
@@ -3252,7 +3224,7 @@
         "Usure pneus arrière": "40%",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 118
+      "sort_order": 117
     },
     {
       "id": "10676",
@@ -3279,7 +3251,7 @@
         "Dimension pneus arrière": "420 70 28",
         "Usure pneus arrière": "30%"
       },
-      "sort_order": 119
+      "sort_order": 118
     },
     {
       "id": "10664",
@@ -3306,7 +3278,7 @@
         "Dimension pneus arrière": "13.6.38",
         "Usure pneus arrière": "80%"
       },
-      "sort_order": 120
+      "sort_order": 119
     },
     {
       "id": "10663",
@@ -3333,7 +3305,7 @@
         "Dimension pneus arrière": "460 85 38",
         "Usure pneus arrière": "15%"
       },
-      "sort_order": 121
+      "sort_order": 120
     },
     {
       "id": "10662",
@@ -3360,7 +3332,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 122
+      "sort_order": 121
     },
     {
       "id": "10661",
@@ -3387,7 +3359,7 @@
         "Dimension pneus arrière": "540 65 38",
         "Usure pneus arrière": "20%"
       },
-      "sort_order": 123
+      "sort_order": 122
     },
     {
       "id": "10653",
@@ -3414,7 +3386,7 @@
         "Dimension pneus arrière": "460 85 38",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 124
+      "sort_order": 123
     },
     {
       "id": "10624",
@@ -3439,7 +3411,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 125
+      "sort_order": 124
     },
     {
       "id": "10606",
@@ -3466,7 +3438,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "60%"
       },
-      "sort_order": 126
+      "sort_order": 125
     },
     {
       "id": "10585",
@@ -3494,7 +3466,7 @@
         "Usure pneus arrière": "10%",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 127
+      "sort_order": 126
     },
     {
       "id": "10581",
@@ -3521,7 +3493,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 128
+      "sort_order": 127
     },
     {
       "id": "10580",
@@ -3548,7 +3520,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "40%"
       },
-      "sort_order": 129
+      "sort_order": 128
     },
     {
       "id": "10556",
@@ -3575,7 +3547,7 @@
         "Dimension pneus arrière": "520 85 38",
         "Usure pneus arrière": "5%"
       },
-      "sort_order": 130
+      "sort_order": 129
     },
     {
       "id": "10552",
@@ -3602,7 +3574,7 @@
         "Dimension pneus arrière": "650 75 38",
         "Usure pneus arrière": "5%"
       },
-      "sort_order": 131
+      "sort_order": 130
     },
     {
       "id": "10550",
@@ -3629,7 +3601,7 @@
         "Dimension pneus arrière": "650 65 38",
         "Usure pneus arrière": "60%"
       },
-      "sort_order": 132
+      "sort_order": 131
     },
     {
       "id": "10542",
@@ -3657,7 +3629,7 @@
         "Usure pneus arrière": "20%",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 133
+      "sort_order": 132
     },
     {
       "id": "10530",
@@ -3685,7 +3657,7 @@
         "Usure pneus arrière": "NEUFS",
         "Vitesse maxi": "52 Km/h"
       },
-      "sort_order": 134
+      "sort_order": 133
     },
     {
       "id": "10523",
@@ -3713,7 +3685,7 @@
         "Usure pneus arrière": "30%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 135
+      "sort_order": 134
     },
     {
       "id": "10517",
@@ -3741,7 +3713,7 @@
         "Usure pneus arrière": "15%",
         "Vitesse maxi": "42 Km/h"
       },
-      "sort_order": 136
+      "sort_order": 135
     },
     {
       "id": "10509",
@@ -3769,7 +3741,7 @@
         "Usure pneus arrière": "5%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 137
+      "sort_order": 136
     },
     {
       "id": "10503",
@@ -3797,7 +3769,7 @@
         "Usure pneus arrière": "10%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 138
+      "sort_order": 137
     },
     {
       "id": "10480",
@@ -3824,7 +3796,7 @@
         "Dimension pneus arrière": "620 70 42",
         "Usure pneus arrière": "35%"
       },
-      "sort_order": 139
+      "sort_order": 138
     },
     {
       "id": "10460",
@@ -3851,7 +3823,7 @@
         "Dimension pneus arrière": "600 65 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 140
+      "sort_order": 139
     },
     {
       "id": "10458",
@@ -3878,7 +3850,7 @@
         "Dimension pneus arrière": "460 85 38",
         "Usure pneus arrière": "65%"
       },
-      "sort_order": 141
+      "sort_order": 140
     },
     {
       "id": "10457",
@@ -3905,7 +3877,7 @@
         "Dimension pneus arrière": "13.6.38",
         "Usure pneus arrière": "75%"
       },
-      "sort_order": 142
+      "sort_order": 141
     },
     {
       "id": "10445",
@@ -3932,7 +3904,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 143
+      "sort_order": 142
     },
     {
       "id": "10437",
@@ -3960,7 +3932,7 @@
         "Usure pneus arrière": "40%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 144
+      "sort_order": 143
     },
     {
       "id": "10430",
@@ -3987,7 +3959,7 @@
         "Dimension pneus arrière": "18.4.38",
         "Usure pneus arrière": "5%"
       },
-      "sort_order": 145
+      "sort_order": 144
     },
     {
       "id": "10429",
@@ -4014,7 +3986,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "10%"
       },
-      "sort_order": 146
+      "sort_order": 145
     },
     {
       "id": "10393",
@@ -4041,7 +4013,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 147
+      "sort_order": 146
     },
     {
       "id": "10387",
@@ -4068,7 +4040,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 148
+      "sort_order": 147
     },
     {
       "id": "10359",
@@ -4095,7 +4067,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "30%"
       },
-      "sort_order": 149
+      "sort_order": 148
     },
     {
       "id": "10354",
@@ -4122,7 +4094,7 @@
         "Dimension pneus arrière": "420 85 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 150
+      "sort_order": 149
     },
     {
       "id": "10346",
@@ -4149,7 +4121,7 @@
         "Dimension pneus arrière": "520 70 34",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 151
+      "sort_order": 150
     },
     {
       "id": "10333",
@@ -4177,7 +4149,7 @@
         "Usure pneus arrière": "80%",
         "Vitesse maxi": "40 Km/h"
       },
-      "sort_order": 152
+      "sort_order": 151
     },
     {
       "id": "10298",
@@ -4204,7 +4176,7 @@
         "Dimension pneus arrière": "460 85 38",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 153
+      "sort_order": 152
     },
     {
       "id": "10260",
@@ -4231,7 +4203,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "30%"
       },
-      "sort_order": 154
+      "sort_order": 153
     },
     {
       "id": "10226",
@@ -4258,7 +4230,7 @@
         "Dimension pneus arrière": "650 65 42",
         "Usure pneus arrière": "55%"
       },
-      "sort_order": 155
+      "sort_order": 154
     },
     {
       "id": "10204",
@@ -4285,7 +4257,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 156
+      "sort_order": 155
     },
     {
       "id": "10189",
@@ -4313,7 +4285,7 @@
         "Usure pneus arrière": "45%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 157
+      "sort_order": 156
     },
     {
       "id": "10178",
@@ -4340,7 +4312,7 @@
         "Dimension pneus arrière": "650 75 38",
         "Usure pneus arrière": "10%"
       },
-      "sort_order": 158
+      "sort_order": 157
     },
     {
       "id": "10099",
@@ -4367,7 +4339,7 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "25%"
       },
-      "sort_order": 159
+      "sort_order": 158
     },
     {
       "id": "10054",
@@ -4395,7 +4367,7 @@
         "Usure pneus arrière": "30%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 160
+      "sort_order": 159
     },
     {
       "id": "10032",
@@ -4422,7 +4394,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "30%"
       },
-      "sort_order": 161
+      "sort_order": 160
     },
     {
       "id": "10023",
@@ -4449,7 +4421,7 @@
         "Dimension pneus arrière": "460 85 38",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 162
+      "sort_order": 161
     },
     {
       "id": "9973",
@@ -4463,7 +4435,7 @@
       "price": "4 850,00 € HT",
       "image": "https://www.nauleau-agricole.com/media/grappin-occasion-hultdins-super-grip-520s-rotator-5409-1.jpg",
       "characteristics": {},
-      "sort_order": 163
+      "sort_order": 162
     },
     {
       "id": "9960",
@@ -4491,7 +4463,7 @@
         "Usure pneus arrière": "50%",
         "Vitesse maxi": "50 Km/h"
       },
-      "sort_order": 164
+      "sort_order": 163
     },
     {
       "id": "9947",
@@ -4518,7 +4490,7 @@
         "Dimension pneus arrière": "16.9.34",
         "Usure pneus arrière": "70%"
       },
-      "sort_order": 165
+      "sort_order": 164
     },
     {
       "id": "9915",
@@ -4545,7 +4517,7 @@
         "Dimension pneus arrière": "650 85 38",
         "Usure pneus arrière": "80%"
       },
-      "sort_order": 166
+      "sort_order": 165
     },
     {
       "id": "9898",
@@ -4573,7 +4545,7 @@
         "Usure pneus arrière": "5%",
         "Vitesse maxi": "40 Km/h"
       },
-      "sort_order": 167
+      "sort_order": 166
     },
     {
       "id": "9893",
@@ -4600,7 +4572,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "5%"
       },
-      "sort_order": 168
+      "sort_order": 167
     },
     {
       "id": "9796",
@@ -4627,7 +4599,7 @@
         "Dimension pneus arrière": "420 80 46",
         "Usure pneus arrière": "15%"
       },
-      "sort_order": 169
+      "sort_order": 168
     },
     {
       "id": "9771",
@@ -4654,7 +4626,7 @@
         "Dimension pneus arrière": "420 85 34",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 170
+      "sort_order": 169
     },
     {
       "id": "9745",
@@ -4681,7 +4653,7 @@
         "Dimension pneus arrière": "520 85 38",
         "Usure pneus arrière": "NEUFS"
       },
-      "sort_order": 171
+      "sort_order": 170
     },
     {
       "id": "9610",
@@ -4708,7 +4680,7 @@
         "Dimension pneus arrière": "540 65 34",
         "Usure pneus arrière": "25%"
       },
-      "sort_order": 172
+      "sort_order": 171
     },
     {
       "id": "9604",
@@ -4735,7 +4707,7 @@
         "Dimension pneus arrière": "650 65 38",
         "Usure pneus arrière": "30%"
       },
-      "sort_order": 173
+      "sort_order": 172
     },
     {
       "id": "9595",
@@ -4762,7 +4734,7 @@
         "Dimension pneus arrière": "580 70 38",
         "Usure pneus arrière": "25%"
       },
-      "sort_order": 174
+      "sort_order": 173
     },
     {
       "id": "9350",
@@ -4790,7 +4762,7 @@
         "Usure pneus arrière": "40%",
         "Vitesse maxi": "30 Km/h"
       },
-      "sort_order": 175
+      "sort_order": 174
     },
     {
       "id": "8891",
@@ -4817,7 +4789,7 @@
         "Dimension pneus arrière": "420 80 38",
         "Usure pneus arrière": "50%"
       },
-      "sort_order": 176
+      "sort_order": 175
     },
     {
       "id": "11223",
@@ -5138,26 +5110,6 @@
       "sort_order": 14
     },
     {
-      "id": "11299",
-      "category": "materiels",
-      "subcategory": null,
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/materiels/11299-duro-df-36.html",
-      "model": "DURO DF 36",
-      "brand": "DURO",
-      "power": null,
-      "hours": null,
-      "price": "4 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/decompacteur-occasion-duro-df36-6769-1.jpg",
-      "characteristics": {
-        "Type": "Décompacteur",
-        "Marque": "DURO",
-        "Modèle": "DF 36",
-        "État": "Occasion - Très bon état",
-        "Année": "2004"
-      },
-      "sort_order": 15
-    },
-    {
       "id": "10877",
       "category": "materiels",
       "subcategory": null,
@@ -5176,7 +5128,7 @@
         "Année": "2005",
         "Heures": "4700 h"
       },
-      "sort_order": 16
+      "sort_order": 15
     },
     {
       "id": "9810",
@@ -5200,7 +5152,7 @@
         "Hauteur de levage": "4.00 M",
         "Capacité de levage": "4 T"
       },
-      "sort_order": 17
+      "sort_order": 16
     },
     {
       "id": "11140",
@@ -5220,7 +5172,7 @@
         "État": "Occasion - État moyen",
         "Année": "2007"
       },
-      "sort_order": 18
+      "sort_order": 17
     },
     {
       "id": "11021",
@@ -5242,7 +5194,7 @@
         "Heures": "2700 h",
         "Puissance": "40"
       },
-      "sort_order": 19
+      "sort_order": 18
     },
     {
       "id": "10127",
@@ -5262,7 +5214,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2002"
       },
-      "sort_order": 20
+      "sort_order": 19
     },
     {
       "id": "10326",
@@ -5282,7 +5234,7 @@
         "État": "Occasion - Très bon état",
         "Année": "1997"
       },
-      "sort_order": 21
+      "sort_order": 20
     },
     {
       "id": "11247",
@@ -5302,7 +5254,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2019"
       },
-      "sort_order": 22
+      "sort_order": 21
     },
     {
       "id": "11249",
@@ -5322,7 +5274,7 @@
         "État": "Occasion - Bon état",
         "Année": "2016"
       },
-      "sort_order": 23
+      "sort_order": 22
     },
     {
       "id": "10894",
@@ -5343,7 +5295,7 @@
         "Année": "2005",
         "Heures": "690 h"
       },
-      "sort_order": 24
+      "sort_order": 23
     },
     {
       "id": "11191",
@@ -5365,7 +5317,7 @@
         "Heures": "0 h",
         "Puissance": "9.5"
       },
-      "sort_order": 25
+      "sort_order": 24
     },
     {
       "id": "10835",
@@ -5386,7 +5338,7 @@
         "Année": "2011",
         "Heures": "4600 h"
       },
-      "sort_order": 26
+      "sort_order": 25
     },
     {
       "id": "11283",
@@ -5407,7 +5359,7 @@
         "Année": "2018",
         "Heures": "4100 h"
       },
-      "sort_order": 27
+      "sort_order": 26
     },
     {
       "id": "10477",
@@ -5428,7 +5380,7 @@
         "Année": "2024",
         "Heures": "9 h"
       },
-      "sort_order": 28
+      "sort_order": 27
     },
     {
       "id": "11046",
@@ -5448,7 +5400,7 @@
         "État": "Occasion - Bon état",
         "Année": "2016"
       },
-      "sort_order": 29
+      "sort_order": 28
     },
     {
       "id": "11189",
@@ -5470,7 +5422,7 @@
         "Heures": "2588 h",
         "Puissance": "50"
       },
-      "sort_order": 30
+      "sort_order": 29
     },
     {
       "id": "11295",
@@ -5494,7 +5446,7 @@
         "Hauteur de levage": "5.00 M",
         "Capacité de levage": "2.00 T"
       },
-      "sort_order": 31
+      "sort_order": 30
     },
     {
       "id": "11211",
@@ -5516,7 +5468,7 @@
         "Hauteur de levage": "6 M",
         "Capacité de levage": "2.5 T"
       },
-      "sort_order": 32
+      "sort_order": 31
     },
     {
       "id": "9680",
@@ -5540,7 +5492,7 @@
         "Hauteur de levage": "10.5 m",
         "Capacité de levage": "3.30 T"
       },
-      "sort_order": 33
+      "sort_order": 32
     },
     {
       "id": "11026",
@@ -5561,7 +5513,7 @@
         "Année": "2012",
         "Heures": "2670 h"
       },
-      "sort_order": 34
+      "sort_order": 33
     },
     {
       "id": "10366",
@@ -5581,7 +5533,7 @@
         "État": "Occasion - Bon état",
         "Année": "2012"
       },
-      "sort_order": 35
+      "sort_order": 34
     },
     {
       "id": "10103",
@@ -5603,7 +5555,7 @@
         "Heures": "1488 h",
         "Puissance": "546"
       },
-      "sort_order": 36
+      "sort_order": 35
     },
     {
       "id": "11240",
@@ -5624,7 +5576,7 @@
         "Année": "2021",
         "Heures": "2480 h"
       },
-      "sort_order": 37
+      "sort_order": 36
     },
     {
       "id": "10914",
@@ -5645,7 +5597,7 @@
         "Année": "2017",
         "Heures": "2030 h"
       },
-      "sort_order": 38
+      "sort_order": 37
     },
     {
       "id": "10999",
@@ -5668,7 +5620,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.5 T"
       },
-      "sort_order": 39
+      "sort_order": 38
     },
     {
       "id": "11288",
@@ -5689,7 +5641,7 @@
         "Année": "2021",
         "Heures": "4400 h"
       },
-      "sort_order": 40
+      "sort_order": 39
     },
     {
       "id": "11197",
@@ -5709,7 +5661,7 @@
         "État": "Occasion - Bon état",
         "Année": "2003"
       },
-      "sort_order": 41
+      "sort_order": 40
     },
     {
       "id": "11300",
@@ -5729,7 +5681,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2023"
       },
-      "sort_order": 42
+      "sort_order": 41
     },
     {
       "id": "10760",
@@ -5749,27 +5701,7 @@
         "État": "Occasion - Bon état",
         "Année": "1995"
       },
-      "sort_order": 43
-    },
-    {
-      "id": "11282",
-      "category": "materiels",
-      "subcategory": null,
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/materiels/11282-kverneland-kubota-rm4005v.html",
-      "model": "KVERNELAND / KUBOTA RM4005V",
-      "brand": "KVERNELAND",
-      "power": null,
-      "hours": null,
-      "price": "26 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/charrue-occasion-kverneland-rm4005v-6746-1.jpg",
-      "characteristics": {
-        "Type": "Charrue",
-        "Marque": "KVERNELAND",
-        "Modèle": "RM4005V",
-        "État": "Occasion - Très bon état",
-        "Année": "2023"
-      },
-      "sort_order": 44
+      "sort_order": 42
     },
     {
       "id": "11108",
@@ -5789,7 +5721,7 @@
         "État": "Occasion - Bon état",
         "Année": "1998"
       },
-      "sort_order": 45
+      "sort_order": 43
     },
     {
       "id": "11135",
@@ -5809,7 +5741,7 @@
         "État": "Occasion - Bon état",
         "Année": "2002"
       },
-      "sort_order": 46
+      "sort_order": 44
     },
     {
       "id": "11150",
@@ -5829,7 +5761,7 @@
         "État": "Occasion - État moyen",
         "Année": "1993"
       },
-      "sort_order": 47
+      "sort_order": 45
     },
     {
       "id": "11298",
@@ -5848,7 +5780,7 @@
         "Modèle": "SAPHIR 7 / 300 S B +  ZIRKON 8 / 300",
         "État": "Occasion - Bon état"
       },
-      "sort_order": 48
+      "sort_order": 46
     },
     {
       "id": "10846",
@@ -5868,7 +5800,7 @@
         "État": "Neuf",
         "Année": "2026"
       },
-      "sort_order": 49
+      "sort_order": 47
     },
     {
       "id": "11216",
@@ -5891,7 +5823,7 @@
         "Hauteur de levage": "6.00 M",
         "Capacité de levage": "2.7 T"
       },
-      "sort_order": 50
+      "sort_order": 48
     },
     {
       "id": "11024",
@@ -5914,7 +5846,7 @@
         "Hauteur de levage": "6",
         "Capacité de levage": "3.4"
       },
-      "sort_order": 51
+      "sort_order": 49
     },
     {
       "id": "10858",
@@ -5937,7 +5869,7 @@
         "Hauteur de levage": "18 M",
         "Capacité de levage": "4 T"
       },
-      "sort_order": 52
+      "sort_order": 50
     },
     {
       "id": "10851",
@@ -5960,7 +5892,7 @@
         "Hauteur de levage": "6 M",
         "Capacité de levage": "2.5 T"
       },
-      "sort_order": 53
+      "sort_order": 51
     },
     {
       "id": "10836",
@@ -5983,7 +5915,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.2 T"
       },
-      "sort_order": 54
+      "sort_order": 52
     },
     {
       "id": "10420",
@@ -6005,7 +5937,7 @@
         "Heures": "7500 h",
         "Puissance": "80"
       },
-      "sort_order": 55
+      "sort_order": 53
     },
     {
       "id": "10609",
@@ -6028,7 +5960,7 @@
         "Puissance": "270",
         "Pneumatiques": "800 65 32"
       },
-      "sort_order": 56
+      "sort_order": 54
     },
     {
       "id": "10904",
@@ -6051,7 +5983,7 @@
         "Hauteur de levage": "7 M",
         "Capacité de levage": "3.5 T"
       },
-      "sort_order": 57
+      "sort_order": 55
     },
     {
       "id": "11201",
@@ -6075,7 +6007,7 @@
         "Hauteur de levage": "3.6 M",
         "Capacité de levage": "2.00 T"
       },
-      "sort_order": 58
+      "sort_order": 56
     },
     {
       "id": "9952",
@@ -6099,7 +6031,7 @@
         "Hauteur de levage": "3.60 M",
         "Capacité de levage": "2.50 T"
       },
-      "sort_order": 59
+      "sort_order": 57
     },
     {
       "id": "10758",
@@ -6119,7 +6051,7 @@
         "État": "Occasion - Bon état",
         "Année": "1990"
       },
-      "sort_order": 60
+      "sort_order": 58
     },
     {
       "id": "10930",
@@ -6139,7 +6071,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2014"
       },
-      "sort_order": 61
+      "sort_order": 59
     },
     {
       "id": "11165",
@@ -6161,7 +6093,7 @@
         "Heures": "3700 h",
         "Puissance": "170"
       },
-      "sort_order": 62
+      "sort_order": 60
     },
     {
       "id": "11248",
@@ -6181,7 +6113,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2013"
       },
-      "sort_order": 63
+      "sort_order": 61
     },
     {
       "id": "11102",
@@ -6201,7 +6133,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2020"
       },
-      "sort_order": 64
+      "sort_order": 62
     },
     {
       "id": "11235",
@@ -6221,7 +6153,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2017"
       },
-      "sort_order": 65
+      "sort_order": 63
     },
     {
       "id": "10759",
@@ -6241,7 +6173,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2023"
       },
-      "sort_order": 66
+      "sort_order": 64
     },
     {
       "id": "11241",
@@ -6262,7 +6194,7 @@
         "Année": "2011",
         "Pneumatiques": "TRELLEBORG 360/65R16"
       },
-      "sort_order": 67
+      "sort_order": 65
     },
     {
       "id": "10927",
@@ -6282,7 +6214,7 @@
         "État": "Occasion - Bon état",
         "Année": "2009"
       },
-      "sort_order": 68
+      "sort_order": 66
     },
     {
       "id": "10821",
@@ -6302,7 +6234,7 @@
         "État": "Occasion - État moyen",
         "Année": "2007"
       },
-      "sort_order": 69
+      "sort_order": 67
     },
     {
       "id": "10412",
@@ -6322,7 +6254,7 @@
         "État": "Occasion - Bon état",
         "Année": "1998"
       },
-      "sort_order": 70
+      "sort_order": 68
     },
     {
       "id": "10847",
@@ -6342,7 +6274,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2021"
       },
-      "sort_order": 71
+      "sort_order": 69
     },
     {
       "id": "11301",
@@ -6360,7 +6292,7 @@
         "État": "Occasion - Très bon état",
         "Année": "2014"
       },
-      "sort_order": 72
+      "sort_order": 70
     },
     {
       "id": "10417",
@@ -6379,7 +6311,7 @@
         "Modèle": "75",
         "État": "Occasion - Bon état"
       },
-      "sort_order": 73
+      "sort_order": 71
     },
     {
       "id": "11224",
@@ -6400,7 +6332,7 @@
         "Année": "2017",
         "Heures": "3565 h"
       },
-      "sort_order": 74
+      "sort_order": 72
     },
     {
       "id": "11168",
@@ -6421,7 +6353,7 @@
         "Année": "2014",
         "Heures": "3553 h"
       },
-      "sort_order": 75
+      "sort_order": 73
     },
     {
       "id": "10564",
@@ -6445,7 +6377,7 @@
         "Hauteur de levage": "6.00 M",
         "Capacité de levage": "2.50 T"
       },
-      "sort_order": 76
+      "sort_order": 74
     }
   ]
 }

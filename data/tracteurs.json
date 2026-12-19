@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:18:36Z",
-  "count": 177,
+  "updated_at": "2026-12-19T07:57:56Z",
+  "count": 176,
   "tractors": [
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11297-claas-arion-630.html",
@@ -2094,30 +2094,6 @@
         "Dimension pneus arrière": "520 70 38",
         "Usure pneus arrière": "50%",
         "Vitesse maxi": "42 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/10820-case-ih-maxxum-135-cvx.html",
-      "model": "CASE IH MAXXUM 135 CVX",
-      "brand": "CASE IH",
-      "power": "135 ch",
-      "hours": "510 h",
-      "price": "93 500,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-case-ih-maxxum-135-cvx-6263-1.jpg",
-      "characteristics": {
-        "Marque": "CASE IH",
-        "Modèle": "MAXXUM 135 CVX",
-        "État": "Occasion - Très bon état",
-        "Année": "2022",
-        "Heures": "510 h",
-        "Puissance": "135 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "480 70 28",
-        "Usure pneus avant": "5%",
-        "Dimension pneus arrière": "580 70 38",
-        "Usure pneus arrière": "5%",
-        "Vitesse maxi": "40 Km/h"
       }
     },
     {
