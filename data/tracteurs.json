@@ -1,7 +1,124 @@
 {
-  "updated_at": "2026-12-21T08:57:58Z",
-  "count": 176,
+  "updated_at": "2026-12-22T08:58:22Z",
+  "count": 180,
   "tractors": [
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11306-valtra-6300.html",
+      "model": "VALTRA 6300",
+      "brand": "VALTRA",
+      "power": "100 ch",
+      "hours": "17000 h",
+      "price": "12 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-6400-6790-1.jpg",
+      "characteristics": {
+        "Marque": "VALTRA",
+        "Modèle": "6300",
+        "État": "Occasion - Bon état",
+        "Année": "1997",
+        "Heures": "17000 h",
+        "Puissance": "100 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "HI-LO",
+        "Dimension pneus avant": "13.6.28",
+        "Usure pneus avant": "60%",
+        "Dimension pneus arrière": "16.9.38",
+        "Usure pneus arrière": "70%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11305-fendt-312-vario-s4-profi.html",
+      "model": "FENDT 312 VARIO S4 PROFI",
+      "brand": "FENDT",
+      "power": "120 ch",
+      "hours": "4537 h",
+      "price": "75 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-312-profi-s4-6739-1.jpg",
+      "characteristics": {
+        "Marque": "FENDT",
+        "Modèle": "312 VARIO S4 PROFI",
+        "État": "Occasion - Très bon état",
+        "Année": "2019",
+        "Heures": "4537 h",
+        "Puissance": "120 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "VARIATION CONTINUE",
+        "Dimension pneus avant": "480/65R24",
+        "Usure pneus avant": "40%",
+        "Dimension pneus arrière": "540/65R38",
+        "Usure pneus arrière": "40%",
+        "Vitesse maxi": "42 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11304-claas-arion-650-cebis.html",
+      "model": "CLAAS ARION 650 CEBIS",
+      "brand": "CLAAS",
+      "power": "180 ch",
+      "hours": "4900 h",
+      "price": "69 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-arion-650-6760-1.jpg",
+      "characteristics": {
+        "Marque": "CLAAS",
+        "Modèle": "ARION 650 CEBIS",
+        "État": "Occasion - Bon état",
+        "Année": "2020",
+        "Heures": "4900 h",
+        "Puissance": "180 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "FULL POWERSHIFT",
+        "Dimension pneus avant": "600 65 28",
+        "Usure pneus avant": "20%",
+        "Dimension pneus arrière": "650 65 42",
+        "Usure pneus arrière": "50%",
+        "Vitesse maxi": "50 Km/h"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11303-fendt-513-profi.html",
+      "model": "FENDT 513 profi",
+      "brand": "FENDT",
+      "power": "130 ch",
+      "hours": "8800 h",
+      "price": "55 000,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-513-profi-6776-1.jpg",
+      "characteristics": {
+        "Marque": "FENDT",
+        "Modèle": "513 profi",
+        "État": "Occasion - Bon état",
+        "Année": "2015",
+        "Heures": "8800 h",
+        "Puissance": "130 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "VARIATION CONTINUE",
+        "Dimension pneus avant": "540 65 28",
+        "Usure pneus avant": "80%",
+        "Dimension pneus arrière": "650 65 38",
+        "Usure pneus arrière": "70%"
+      }
+    },
+    {
+      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11302-claas-arion-450.html",
+      "model": "CLAAS ARION 450",
+      "brand": "CLAAS",
+      "power": "130 ch",
+      "hours": "1250 h",
+      "price": "67 500,00 € HT",
+      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-claas-arion-450-6608-1.jpg",
+      "characteristics": {
+        "Marque": "CLAAS",
+        "Modèle": "ARION 450",
+        "État": "Occasion - Très bon état",
+        "Année": "2017",
+        "Heures": "1250 h",
+        "Puissance": "130 ch",
+        "Roues motrices": "4 rm",
+        "Boîte de vitesses": "FULL POWERSHIFT",
+        "Dimension pneus avant": "340 85 28",
+        "Usure pneus avant": "0% (Pneu neuf)",
+        "Dimension pneus arrière": "420 85 38",
+        "Usure pneus arrière": "0% (Pneu neuf)"
+      }
+    },
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11297-claas-arion-630.html",
       "model": "CLAAS ARION 630",
@@ -3873,29 +3990,6 @@
         "Dimension pneus arrière": "420 70 38",
         "Usure pneus arrière": "5%",
         "Vitesse maxi": "40 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/9893-valtra-n135-direct.html",
-      "model": "VALTRA N135 DIRECT",
-      "brand": "VALTRA",
-      "power": "135 ch",
-      "hours": "318 h",
-      "price": "105 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-valtra-n135-direct-5308-1.jpg",
-      "characteristics": {
-        "Marque": "VALTRA",
-        "Modèle": "N135 DIRECT",
-        "État": "Occasion - Très bon état",
-        "Année": "2024",
-        "Heures": "318 h",
-        "Puissance": "135 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "480 70 28",
-        "Usure pneus avant": "5%",
-        "Dimension pneus arrière": "580 70 38",
-        "Usure pneus arrière": "5%"
       }
     },
     {
