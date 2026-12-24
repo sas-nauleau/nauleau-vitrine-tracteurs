@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T08:51:01Z",
-  "count": 180,
+  "updated_at": "2026-12-24T08:55:47Z",
+  "count": 179,
   "tractors": [
     {
       "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11306-valtra-6300.html",
@@ -235,30 +235,6 @@
         "Dimension pneus arrière": "580/70R38",
         "Usure pneus arrière": "60%",
         "Vitesse maxi": "42 Km/h"
-      }
-    },
-    {
-      "url": "https://www.nauleau-agricole.com/tracteurs-materiels/tracteurs/11289-fendt-310-vario-s4-profi.html",
-      "model": "FENDT 310 VARIO S4 PROFI",
-      "brand": "FENDT",
-      "power": "110 ch",
-      "hours": "4055 h",
-      "price": "60 000,00 € HT",
-      "image": "https://www.nauleau-agricole.com/media/tracteur-occasion-fendt-310-profi-6738-1.jpg",
-      "characteristics": {
-        "Marque": "FENDT",
-        "Modèle": "310 VARIO S4 PROFI",
-        "État": "Occasion - Très bon état",
-        "Année": "2017",
-        "Heures": "4055 h",
-        "Puissance": "110 ch",
-        "Roues motrices": "4 rm",
-        "Boîte de vitesses": "VARIATION CONTINUE",
-        "Dimension pneus avant": "210/95R32",
-        "Usure pneus avant": "10%",
-        "Dimension pneus arrière": "270/95R46",
-        "Usure pneus arrière": "20%",
-        "Vitesse maxi": "43 Km/h"
       }
     },
     {
